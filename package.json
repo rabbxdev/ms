@@ -1,0 +1,31 @@
+{
+  "name": "@rabbx/ms",
+  "version": "1.0.0",
+  "description": "Ultrafast formatter and parser for time durations. 20-30x faster than the original `ms` package, zero dependencies, 450 bytes gzip.",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports":{
+    ".":{
+      "types": "dist/index.d.ts",
+      "import": "dist/index.js",
+       "default": "dist/index.js"
+    }
+  },
+  "files": ["dist","README.md","license.md"],
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "homepage":"https://github.com/rabbxdev/ms",
+  "repository":{
+    "type":"git",
+     "url":"https://github.com/rabbxdev/ms"
+  },
+  "license":"MIT",
+  "author":"rabbxdev team"
+}
